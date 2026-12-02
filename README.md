@@ -43,10 +43,12 @@ I treat coding agents as part of the team, not as autocomplete. That means givin
 | Project | Stack | Highlights |
 |---|---|---|
 | [**skills**](https://github.com/hebertpaziam/skills) | Markdown · Node.js · OpenSpec · SonarQube | Agent skills with 100+ reference docs, composable, spec-driven, MIT |
-| [**challenge-exchange-order**](https://github.com/hebertpaziam/challenge-exchange-order) · [live](https://challenge-exchange-order.vercel.app) | Angular 20 · Signals · Jest | Multi-step currency order flow. ESLint, CodeQL, tests and coverage on CI |
-| [**challenge-interactive-dashboard**](https://github.com/hebertpaziam/challenge-interactive-dashboard) · [live](https://challenge-interactive-dashboard.vercel.app) | React · Next.js · Tailwind · TypeScript | Chart + pivot table over multiple JSON sources, real-time filtering |
-| [**challenge-burger**](https://github.com/hebertpaziam/challenge-burger) · [live](https://challenge-burger.vercel.app) | React · Next.js · Context API · Jest | Pixel-perfect ordering UI with i18n for dates and currency |
+| [**currency-exchange-flow**](https://github.com/hebertpaziam/currency-exchange-flow) · [live](https://challenge-exchange-order.vercel.app) | Angular 20 · Signals · Jest | Multi-step currency order flow. ESLint, CodeQL, tests and coverage on CI |
+| [**react-pivot-dashboard**](https://github.com/hebertpaziam/react-pivot-dashboard) · [live](https://challenge-interactive-dashboard.vercel.app) | React · Next.js · Tailwind · TypeScript | Chart + pivot table over multiple JSON sources, real-time filtering |
+| [**burger-shop-nextjs**](https://github.com/hebertpaziam/burger-shop-nextjs) · [live](https://challenge-burger.vercel.app) | React · Next.js · Context API · Jest | Pixel-perfect ordering UI with i18n for dates and currency |
 | [**arttu-app**](https://github.com/hebertpaziam/arttu-app) · [live](https://arttu-web.firebaseapp.com/) | Vue.js · Firebase | Full app on Vue with Firebase auth and realtime data |
+| [**password-rules-form**](https://github.com/hebertpaziam/password-rules-form) | React · Next.js · Formik · Yup · Cypress | Form with pluggable password rules, unit and e2e tested |
+| [**chuck-norris-facts-vue**](https://github.com/hebertpaziam/chuck-norris-facts-vue) | Vue · Vuex · TypeScript · Jest · Cypress | PWA over a public API with unit and e2e tests on CI |
 
 ---
 
@@ -82,6 +84,15 @@ I treat coding agents as part of the team, not as autocomplete. That means givin
 </div>
 
 **AI tooling:** Claude Code · GitHub Copilot · Cursor · OpenCode · OpenSpec · MCP · SonarQube
+
+---
+
+## 📊 GitHub
+
+<div align="left">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=hebertpaziam&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hebertpaziam&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top languages"/>
+</div>
 
 ---
 
