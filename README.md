@@ -29,11 +29,6 @@
 ![GitHub followers](https://img.shields.io/github/followers/hebertpaziam?style=social)
 ![GitHub User's stars](https://img.shields.io/github/stars/hebertpaziam?style=social)
 
-<div align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hebertpaziam&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hebertpaziam&layout=compact&langs_count=10&theme=github_dark"/>
-</div>
-
 ### 📫 Get in touch
 
 <div align="left">
