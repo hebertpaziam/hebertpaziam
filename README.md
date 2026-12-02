@@ -24,11 +24,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="Google Cloud" title="Google Cloud"/>
 </div>
 
-
-### 📊 GitHub Stats
-![GitHub followers](https://img.shields.io/github/followers/hebertpaziam?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/hebertpaziam?style=social)
-
 ### 📫 Get in touch
 
 <div align="left">
